@@ -1,0 +1,37 @@
+# Everoyal Precision - open engineering reference handbook (MkDocs, built-in theme)
+site_name: Everoyal Precision Engineering Reference Handbook
+site_description: >-
+  Open engineering reference notes for build-to-print robot enclosures,
+  small-batch CNC machining, sheet metal and finishing.
+site_author: Suzhou Everoyal Precision Co., Ltd.
+
+# site_url placeholder:
+# After the project is imported and built on Read the Docs, replace the value below
+# with the real published address shown in the Read the Docs project dashboard,
+# for example https://everoyal-engineering-handbook.readthedocs.io/en/latest/
+# (or a custom domain, if one is configured later).
+site_url: "https://everoyal-engineering-handbook.readthedocs.io/en/latest/"
+
+copyright: "© Suzhou Everoyal Precision Co., Ltd. (Suzhou, Jiangsu, China). Content licensed under CC-BY-4.0."
+
+theme:
+  name: readthedocs
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - toc:
+      permalink: true
+
+# Navigation: only files that exist are listed, so the first strict build succeeds.
+nav:
+  - Home: index.md
+  # Chapter template - add a page under docs/ first, then uncomment the matching line:
+  # - DFM for Robot Enclosures: dfm-robot-enclosures.md
+  # - Joint Housing GD&T: joint-housing-gdt.md
+  # - Finishing and Masking: finishing-masking.md
+  # - Sheet Metal and CNC Interfaces: sheet-metal-cnc-interfaces.md
+  # - Process Selection for Small Batches: process-selection.md
