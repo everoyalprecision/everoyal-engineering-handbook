@@ -1,18 +1,13 @@
-# Everoyal Precision - open engineering reference handbook (MkDocs, built-in theme)
-site_name: Everoyal Precision Engineering Reference Handbook
+# Everoyal Precision - Multi-Chapter Robotics & CNC Engineering Handbook (MkDocs)
+site_name: Everoyal Robotics & CNC Engineering Handbook
 site_description: >-
-  Open engineering reference notes for build-to-print robot enclosures,
-  small-batch CNC machining, sheet metal and finishing.
+  Open multi-chapter engineering reference for build-to-print robot enclosures,
+  joint housings, small-batch CNC machining, sheet-metal interfaces, IP65/IP67
+  sealing, threaded inserts, surface finishing, and First Article Inspection.
 site_author: Suzhou Everoyal Precision Co., Ltd.
-
-# site_url placeholder:
-# After the project is imported and built on Read the Docs, replace the value below
-# with the real published address shown in the Read the Docs project dashboard,
-# for example https://everoyal-engineering-handbook.readthedocs.io/en/latest/
-# (or a custom domain, if one is configured later).
 site_url: "https://everoyal-engineering-handbook.readthedocs.io/en/latest/"
-
 copyright: "© Suzhou Everoyal Precision Co., Ltd. (Suzhou, Jiangsu, China). Content licensed under CC-BY-4.0."
+use_directory_urls: true
 
 theme:
   name: readthedocs
@@ -26,12 +21,48 @@ markdown_extensions:
   - toc:
       permalink: true
 
-# Navigation: only files that exist are listed, so the first strict build succeeds.
 nav:
   - Home: index.md
-  # Chapter template - add a page under docs/ first, then uncomment the matching line:
-  # - DFM for Robot Enclosures: dfm-robot-enclosures.md
-  # - Joint Housing GD&T: joint-housing-gdt.md
-  # - Finishing and Masking: finishing-masking.md
-  # - Sheet Metal and CNC Interfaces: sheet-metal-cnc-interfaces.md
-  # - Process Selection for Small Batches: process-selection.md
+  - Overview:
+      - How to Use This Handbook: overview/how-to-use-this-handbook.md
+      - Single-Factory Coordination: overview/single-factory-coordination.md
+  - "1. Humanoid Robot Enclosure DFM":
+      - Overview: ch01-enclosure-dfm/index.md
+      - Enclosure DFM Checklist: ch01-enclosure-dfm/enclosure-dfm-checklist.md
+  - "2. Small-Batch Process Matrix":
+      - Overview: ch02-process-matrix/index.md
+      - Process Comparison Matrix: ch02-process-matrix/process-comparison-matrix.md
+  - "3. Joint Housing GD&T & Bearing Bores":
+      - Overview: ch03-joint-housing-gdt/index.md
+      - Bearing-Bore Datums: ch03-joint-housing-gdt/bearing-bore-datums.md
+      - Secondary Finish Stock Allowance: ch03-joint-housing-gdt/finish-stock-allowance.md
+      - Inspection Document Checklist: ch03-joint-housing-gdt/inspection-documents.md
+  - "4. Finishing Masking & Datum Protection":
+      - Overview: ch04-finishing-masking/index.md
+      - Masking Legend & Keep-Outs: ch04-finishing-masking/masking-legend-and-keepouts.md
+      - Datum Protection & Continuity: ch04-finishing-masking/datum-protection-continuity.md
+      - Pre- & Post-Finish QC Evidence: ch04-finishing-masking/pre-post-finish-qc-evidence.md
+  - "5. Sheet-Metal to CNC Frame Interfaces":
+      - Overview: ch05-sheet-metal-cnc/index.md
+      - Sheet-Metal to CNC Interface: ch05-sheet-metal-cnc/sheet-metal-to-cnc-interface.md
+      - Bend Springback Clearance: ch05-sheet-metal-cnc/bend-springback-clearance.md
+      - Self-Clinch Hardware & Datum Transfer: ch05-sheet-metal-cnc/self-clinch-datum-transfer.md
+  - "6. First Article Inspection (FAI) Pack":
+      - Overview: ch06-fai-pack/index.md
+      - FAI Delivery Pack Structure: ch06-fai-pack/fai-delivery-pack-structure.md
+      - Ballooned Drawing & Datum Verification: ch06-fai-pack/ballooned-drawing-datum-verification.md
+      - Material & Finish Traceability: ch06-fai-pack/material-finish-traceability.md
+  - "7. IP65/IP67 Sealing & Gasket DFM":
+      - Overview: ch07-ip65-ip67-sealing/index.md
+      - O-Ring & Gasket Groove Geometry: ch07-ip65-ip67-sealing/o-ring-gasket-groove-geometry.md
+      - Surface Finish & Toolpath DFM: ch07-ip65-ip67-sealing/surface-finish-toolpath-dfm.md
+      - Anodizing & Powder Masking on Seals: ch07-ip65-ip67-sealing/anodizing-powder-masking-sealing.md
+      - Sealing Inspection & RFQ Checklist: ch07-ip65-ip67-sealing/sealing-inspection-rfq-checklist.md
+  - "8. Threaded Inserts & Fastener Retention":
+      - Overview: ch08-threaded-inserts/index.md
+      - Insert Type Selection: ch08-threaded-inserts/insert-type-selection.md
+      - Hole Prep, Edge Distance & Wall DFM: ch08-threaded-inserts/hole-prep-edge-distance-dfm.md
+      - Finishing Sequence & Galvanic Control: ch08-threaded-inserts/finishing-sequence-galvanic-control.md
+      - Torque Retention, Vibration & QC: ch08-threaded-inserts/torque-retention-vibration-qc.md
+  - Reference & Services:
+      - Service & Resource Index: reference/service-and-resource-index.md

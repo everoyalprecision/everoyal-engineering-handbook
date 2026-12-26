@@ -1,2 +1,2 @@
-# MkDocs core only. No third-party themes or plugins.
+# MkDocs core only (uses built-in readthedocs theme; no third-party plugins required)
 mkdocs==1.6.1

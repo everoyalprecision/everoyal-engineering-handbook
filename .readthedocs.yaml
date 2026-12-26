@@ -1,4 +1,4 @@
-# Read the Docs configuration (v2). Minimal: no custom build commands or external scripts.
+# Read the Docs configuration (v2)
 version: 2
 
 build:

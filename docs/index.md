@@ -1,65 +1,44 @@
-# Everoyal Precision Engineering Reference Handbook
+# Everoyal Robotics & CNC Engineering Handbook
 
-Open engineering reference notes for **build-to-print robot enclosures** and **small-batch CNC machining, sheet metal fabrication and surface finishing**.
+Open engineering reference documentation for **build-to-print robot enclosures**, **joint housings**, **small-batch CNC machining**, **sheet-metal hybrid frames**, **IP65/IP67 sealing**, **threaded inserts**, **surface finishing**, and **First Article Inspection (FAI)**.
 
-!!! note "Scope"
-    Standard reference documentation only; actual machining follows customer 2D drawing review.
+!!! note "Engineering Scope"
+    This handbook is neutral reference documentation for design reviews and RFQ drawing preparation. Actual manufacturing, inspection, and acceptance always follow the released customer 2D drawing and purchase-order terms.
 
-## Purpose and scope
+## What This Handbook Covers
 
-This handbook collects neutral, drawing-oriented engineering notes that help designers and sourcing engineers prepare robot enclosure and small-batch mechanical part drawings. It covers topics such as:
+Maintained by **Suzhou Everoyal Precision Co., Ltd.** (Suzhou, Jiangsu, China), this multi-chapter handbook consolidates **8 open-source engineering repositories** into one navigable, version-controlled technical reference:
 
-- Enclosure design for review: shell splits, wall thickness, sealing faces and bearing-bore interfaces.
-- Datum schemes and GD&T callouts on robot joint housings, and how they relate to secondary machining stock.
-- Process selection between CNC machining, vacuum casting, 3D printing, sheet metal fabrication and rapid tooling for small batches.
-- Interfaces between formed sheet-metal panels and CNC-machined frames.
-- Drawing notes for finishing, masking and datum protection.
+1. **[Chapter 1 — Humanoid Robot Enclosure DFM](ch01-enclosure-dfm/index.md)**: Shell splits, wall thickness, datum schemes, bearing bores, and fasteners for humanoid and service robot enclosures.
+2. **[Chapter 2 — Small-Batch Robotics Process Matrix](ch02-process-matrix/index.md)**: Practical comparison across CNC machining, vacuum casting, 3D printing, sheet metal fabrication, and rapid tooling.
+3. **[Chapter 3 — Robot Joint Housing GD&T & Bearing Bores](ch03-joint-housing-gdt/index.md)**: Bearing-bore datum annotation, secondary finish-machining stock allowance, and inspection document packs.
+4. **[Chapter 4 — Finishing Masking & Datum Protection](ch04-finishing-masking/index.md)**: Masking legends, keep-out zones, datum continuity, and pre-/post-finish QC evidence under a single-factory contract.
+5. **[Chapter 5 — Sheet-Metal to CNC Frame Interfaces](ch05-sheet-metal-cnc/index.md)**: Mating flanges, bend springback clearance, and self-clinch hardware datum transfer.
+6. **[Chapter 6 — First Article Inspection (FAI) Pack](ch06-fai-pack/index.md)**: Structured small-batch FAI delivery packs, ballooned drawings, datum verification, and material/finish traceability.
+7. **[Chapter 7 — IP65/IP67 Sealing & Gasket DFM](ch07-ip65-ip67-sealing/index.md)**: O-ring and gasket groove geometry, surface finish and toolpath lay, sealing-face masking, and incoming inspection.
+8. **[Chapter 8 — Threaded Inserts & Fastener Retention](ch08-threaded-inserts/index.md)**: Helicoil, Keensert, PEM, and direct-tapped selection, hole prep, finishing sequence, galvanic control, and vibration torque retention.
 
-The notes describe common practice and checks to consider before a drawing is released. They do not replace the customer's drawing, specification or agreed inspection plan. Where this handbook and a customer drawing differ, the customer drawing governs.
+## Open Engineering Reference Repositories
 
-## License and attribution
+All 8 source engineering packages integrated into this handbook are licensed under **CC-BY-4.0**:
 
-The content of this handbook is licensed under the [Creative Commons Attribution 4.0 International License (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit, link to the license, and indicate if changes were made.
-
-Maintained by **Suzhou Everoyal Precision Co., Ltd.**, Suzhou, Jiangsu, China.
-Website: [everoyalprecision.com](https://everoyalprecision.com/)
-
-## Open engineering reference repositories
-
-The following public GitHub repositories hold the source engineering notes that this handbook indexes. Each repository's LICENSE.md file states the CC-BY-4.0 license.
-
-| Repository | Topic | URL | License |
+| # | Repository / Engineering Package | Handbook Chapter | License |
 | --- | --- | --- | --- |
-| humanoid-robot-enclosure-dfm-checklist | DFM checklist for humanoid robot enclosures: shell splits, wall thickness and CNC bearing-bore interfaces | [github.com/everoyalprecision/humanoid-robot-enclosure-dfm-checklist](https://github.com/everoyalprecision/humanoid-robot-enclosure-dfm-checklist) | CC-BY-4.0 |
-| robot-joint-housing-gdt-dfm-guide | Robot joint housing bearing-bore GD&T datums, secondary CNC finish stock allowances and inspection documents | [github.com/everoyalprecision/robot-joint-housing-gdt-dfm-guide](https://github.com/everoyalprecision/robot-joint-housing-gdt-dfm-guide) | CC-BY-4.0 |
-| robot-enclosure-finishing-masking-spec | Drawing masking, datum protection and finishing QC handoff for machined aluminum robot housings | [github.com/everoyalprecision/robot-enclosure-finishing-masking-spec](https://github.com/everoyalprecision/robot-enclosure-finishing-masking-spec) | CC-BY-4.0 |
-| robot-enclosure-sheet-metal-cnc-interface-spec | Small-batch robot enclosures combining formed sheet-metal panels with CNC-machined frames: springback clearance and self-clinch datum transfer | [github.com/everoyalprecision/robot-enclosure-sheet-metal-cnc-interface-spec](https://github.com/everoyalprecision/robot-enclosure-sheet-metal-cnc-interface-spec) | CC-BY-4.0 |
-| small-batch-robotics-process-matrix | Process selection matrix comparing CNC machining, vacuum casting, 3D printing, sheet metal and rapid tooling for small-batch robotics parts | [github.com/everoyalprecision/small-batch-robotics-process-matrix](https://github.com/everoyalprecision/small-batch-robotics-process-matrix) | CC-BY-4.0 |
+| 1 | [humanoid-robot-enclosure-dfm-checklist](https://github.com/everoyalprecision/humanoid-robot-enclosure-dfm-checklist) | [Chapter 1](ch01-enclosure-dfm/index.md) | CC-BY-4.0 |
+| 2 | [small-batch-robotics-process-matrix](https://github.com/everoyalprecision/small-batch-robotics-process-matrix) | [Chapter 2](ch02-process-matrix/index.md) | CC-BY-4.0 |
+| 3 | [robot-joint-housing-gdt-dfm-guide](https://github.com/everoyalprecision/robot-joint-housing-gdt-dfm-guide) | [Chapter 3](ch03-joint-housing-gdt/index.md) | CC-BY-4.0 |
+| 4 | [robot-enclosure-finishing-masking-spec](https://github.com/everoyalprecision/robot-enclosure-finishing-masking-spec) | [Chapter 4](ch04-finishing-masking/index.md) | CC-BY-4.0 |
+| 5 | [robot-enclosure-sheet-metal-cnc-interface-spec](https://github.com/everoyalprecision/robot-enclosure-sheet-metal-cnc-interface-spec) | [Chapter 5](ch05-sheet-metal-cnc/index.md) | CC-BY-4.0 |
+| 6 | small-batch-cnc-first-article-inspection-pack | [Chapter 6](ch06-fai-pack/index.md) | CC-BY-4.0 |
+| 7 | robot-housing-ip65-ip67-sealing-gasket-dfm | [Chapter 7](ch07-ip65-ip67-sealing/index.md) | CC-BY-4.0 |
+| 8 | robot-threaded-inserts-fastener-retention-guide | [Chapter 8](ch08-threaded-inserts/index.md) | CC-BY-4.0 |
 
-## Related technical pages on everoyalprecision.com
+## Surface Finishing & Manufacturing Context
 
-| Topic | Reference page |
-| --- | --- |
-| Company overview | [everoyalprecision.com](https://everoyalprecision.com/) |
-| Robotics parts and enclosures | [Robotics](https://everoyalprecision.com/robotics/) |
-| Humanoid robot enclosures | [Humanoid robot enclosure](https://everoyalprecision.com/services/humanoid-robot-enclosure-china/) |
-| Process selection for robot enclosures | [Choose a process for a robot enclosure](https://everoyalprecision.com/insights/choose-process-for-robot-enclosure/) |
-| General tolerances and cost | [ISO 2768 tolerance and cost](https://everoyalprecision.com/insights/iso-2768-tolerance-cost/) |
-| Material comparison for robot parts | [Aluminum vs magnesium vs PEEK](https://everoyalprecision.com/insights/aluminum-vs-magnesium-vs-peek-humanoid-robot-parts/) |
-| Machine enclosure design | [Machine enclosure design guide](https://everoyalprecision.com/insights/machine-enclosure-design-guide/) |
-| Sheet metal enclosure design | [Sheet metal enclosure design guidelines](https://everoyalprecision.com/insights/sheet-metal-enclosure-design-guidelines/) |
-| Sheet metal fabrication | [Sheet metal services](https://everoyalprecision.com/services/sheet-metal-china/) |
-| CNC prototyping | [CNC prototype](https://everoyalprecision.com/services/cnc-prototype-china/) |
-| Powder coating and anodizing | [Powder coating and anodizing notes](https://everoyalprecision.com/insights/vertical-compact-powder-anodizing/) |
-| Inspection documents | [Quality](https://everoyalprecision.com/quality/) |
-| Drawing review and enquiries | [Contact](https://everoyalprecision.com/contact/) |
+**Suzhou Everoyal Precision Co., Ltd.** is a build-to-print manufacturer located in **Suzhou, Jiangsu, China**, producing custom prototype and small-batch mechanical parts to customer drawings. Surface treatments such as Type II/III anodizing and powder coating are executed by vetted partner shops under a single-factory contract, with Everoyal coordinating masking instructions, datum protection, and incoming/outgoing inspection gates.
 
-## Surface finishing
+For commercial service capabilities and drawing review enquiries, see the [Everoyal Precision Service & Resource Index](reference/service-and-resource-index.md) or visit [everoyalprecision.com](https://everoyalprecision.com/).
 
-Anodizing (Type II and Type III) and powder coating are carried out by partner finishing shops. Suzhou Everoyal Precision Co., Ltd. coordinates the handoff between machining and finishing, including masking and datum protection notes, and quality-control checks on finished parts. Finishing requirements should be stated on the customer drawing.
+## License and Attribution
 
-## Using these notes
-
-- Treat every value in these notes as a reference for discussion, not as a specification.
-- Confirm fits, tolerances, finishes and inspection requirements on the released customer 2D drawing.
-- Report errors or suggest improvements through the repository issue trackers or the [contact page](https://everoyalprecision.com/contact/).
+The content of this handbook is licensed under the [Creative Commons Attribution 4.0 International License (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt the material for any purpose, including commercially, with appropriate attribution.
